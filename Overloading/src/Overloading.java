@@ -1,5 +1,3 @@
-// Method Overloading Example in Java (Beginner)
-
 class Calculator {
 
     // 1. Add two integers
